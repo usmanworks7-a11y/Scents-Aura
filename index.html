@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Scents &amp; Aura | Perfumes, order on WhatsApp</title>
-<meta name="description" content="Scents & Aura perfumes. Rs 1,599 se shuru. Seedha WhatsApp pe order karein.">
+<meta name="description" content="Scents & Aura perfumes from Rs 1,599. Order directly on WhatsApp.">
 <meta name="theme-color" content="#0A1424">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,26 +29,16 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 .pulse{animation:pulse .4s}
 @keyframes pulse{50%{transform:scale(1.3)}}
 /* hero */
-.hero{background:var(--ink);color:#EAF4FA;min-height:calc(100svh - 56px - 76px);display:flex}
-.hero .wrap{display:grid;align-content:center;gap:20px;padding-top:12px;padding-bottom:28px;width:100%}
-.hero .art{display:grid;place-items:center;position:relative}
-.hero .art:before{content:"";position:absolute;width:min(70vw,300px);aspect-ratio:1;border-radius:50%;background:var(--navy)}
-.hero .art img{position:relative;width:min(70vw,42svh,340px);aspect-ratio:1;border-radius:20px;animation:rise .9s ease-out both}
-.hero .art:has(img):before{display:none}
-.hero svg{position:relative;height:min(42svh,330px);width:auto;animation:rise .9s ease-out both}
 @keyframes rise{from{opacity:0;transform:translateY(16px)}}
-.hero h1{font-size:clamp(40px,11vw,60px);font-weight:600}
-.hero p{margin:12px 0 0;color:var(--dmut);max-width:34ch}
 .btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 24px;border-radius:12px;font-weight:700;text-decoration:none}
 .btn.ice{background:var(--ice);color:var(--ink)}
 .btn.wa{background:var(--wa);color:var(--ink)}
 .btn.line{border:1.5px solid var(--ink)}
-.hero .btn{margin-top:22px}
 /* catalog */
-section{padding:44px 0}
+section{padding:44px 0}#shop{padding-top:28px}
 section>.wrap>h2,.sech{font-size:clamp(32px,8vw,44px)}
 .sub{margin:8px 0 0;color:var(--mut)}
-.chips{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x proximity;margin:18px -16px 18px;padding:0 16px;scrollbar-width:none}
+.chips{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x proximity;position:sticky;top:56px;z-index:10;background:var(--paper);margin:12px -16px 8px;padding:8px 16px;scrollbar-width:none}
 .chips::-webkit-scrollbar{display:none}
 .chip{flex:none;scroll-snap-align:start;padding:0 20px;border:1.5px solid var(--ink);border-radius:24px;font-weight:600;font-size:15px}
 .chip[aria-pressed=true]{background:var(--ink);color:var(--ice)}
@@ -58,11 +48,11 @@ section>.wrap>h2,.sech{font-size:clamp(32px,8vw,44px)}
 .ph,.pic img,.stage img{width:100%;height:100%;object-fit:cover;display:block;border-radius:16px}
 .pic:has(img){padding:0}
 .card h3{font-size:22px;margin:10px 0 0}
-.card .fam{font-size:14px;color:var(--mut)}
+.card .fam{font-size:13px;font-weight:400;color:var(--mut);margin-left:8px}
 .card .pr{font-weight:700;margin:2px 0 8px}
 .card .btn{width:100%;min-height:48px;font-size:15px}
-.card .btn.add{border:1.5px solid var(--ink)}
-.card .btn.add:active{background:var(--ink);color:var(--ice)}
+.card .btn.add{background:var(--ink);color:var(--ice)}
+.card .btn.add:active{transform:scale(.97)}
 /* deals */
 .deals{background:var(--ink);color:#EAF4FA}
 .deals .sub{color:var(--dmut)}
@@ -121,16 +111,13 @@ footer p{margin:6px 0}
 .toast{position:fixed;left:50%;bottom:calc(88px + env(safe-area-inset-bottom));transform:translate(-50%,12px);z-index:60;background:var(--ice);color:var(--ink);font-weight:700;padding:12px 20px;border-radius:12px;opacity:0;pointer-events:none;transition:.25s;white-space:nowrap}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 @media(min-width:768px){
-.wrap{padding:0 28px}.chips{margin:18px 0;padding:0}.rail{margin:22px 0 0;padding:0 0 6px}
+.wrap{padding:0 28px}.chips{margin:12px 0 8px;padding:8px 0}.rail{margin:22px 0 0;padding:0 0 6px}
 .grid{grid-template-columns:repeat(3,1fr);gap:32px 20px}
 .deal{flex:1 1 0;max-width:none}.rail{overflow:visible}
 .sh{border-radius:22px;bottom:50%;transform:translateY(60%);max-height:86svh}
 .open.sh{transform:translateY(50%)}
 }
 @media(min-width:1000px){
-.hero .wrap{grid-template-columns:1.1fr 1fr;align-items:center;gap:60px}
-.hero .art{order:2}.hero .art img{width:min(60svh,480px)}.hero svg{height:min(60svh,480px)}.hero .art:before{width:420px}
-.hero .btn{display:inline-flex}
 .grid{grid-template-columns:repeat(4,1fr)}
 }
 @media(prefers-reduced-motion:reduce){*,*:before{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
@@ -139,37 +126,30 @@ footer p{margin:6px 0}
 <body>
 <header><div class="wrap">
 <a class="brand" href="#top" aria-label="Scents &amp; Aura home"><img src="logo.png" alt="" onerror="this.remove()"><span>Scents &amp; Aura</span></a>
-<button class="cartbtn" data-act="cart" aria-label="Cart kholein"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="badge" id="cc" aria-hidden="true">0</span></button>
+<button class="cartbtn" data-act="cart" aria-label="Open cart"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="badge" id="cc" aria-hidden="true">0</span></button>
 </div></header>
 
 <main id="top">
-<div class="hero"><div class="wrap">
-<div class="art" id="heroart"></div>
-<div>
-<h1>Khushboo jo poora din saath rahe.</h1>
-<p>8 perfumes, Rs 1,599 se shuru. Order seedha WhatsApp pe.</p>
-<a class="btn ice" href="#shop">Perfumes dekhein</a>
-</div></div></div>
 
 <section id="shop"><div class="wrap">
-<h2>Bestsellers</h2>
-<p class="sub">Apni pasand ka scent chunein. Add dabayein ya detail dekhein.</p>
+<h2>Our Perfumes</h2>
+<p class="sub">8 fragrances, from Rs 1,599. Tap a bottle for notes and details.</p>
 <div class="chips" id="chips" role="group" aria-label="Filter"></div>
 <div class="grid" id="grid"></div>
 </div></section>
 
 <section class="deals" id="deals"><div class="wrap">
 <h2>Deals</h2>
-<p class="sub">Zyada lein, kam dein. Apni marzi ke perfumes chunein.</p>
+<p class="sub">Buy more, pay less. Mix any perfumes you like.</p>
 <div class="rail" id="rail"></div>
 </div></section>
 
 <section class="why"><div class="wrap">
-<h2>Kyun Scents &amp; Aura</h2>
+<h2>Why Scents &amp; Aura</h2>
 <ul>
-<li><h3>Long lasting</h3><p>Ek spray, din bhar khushboo. Kapron pe bhi der tak rehti hai.</p></li>
-<li><h3>WhatsApp pe seedha order</h3><p>Koi login nahi, koi form nahi. Perfume chunein aur message bhej dein.</p></li>
-<li><h3>Cash on delivery</h3><p>Parcel mile to payment karein. Apne shehr ka confirm WhatsApp pe pooch lein.</p></li>
+<li><h3>Long lasting</h3><p>One spray stays with you all day, even on clothes.</p></li>
+<li><h3>Order straight on WhatsApp</h3><p>No login, no forms. Pick your perfumes and send one message.</p></li>
+<li><h3>Cash on delivery</h3><p>Pay when your parcel arrives. Confirm your city with us on WhatsApp.</p></li>
 </ul>
 </div></section>
 </main>
@@ -177,12 +157,12 @@ footer p{margin:6px 0}
 <footer><div class="wrap">
 <img src="logo.png" alt="Scents &amp; Aura" onerror="this.remove()">
 <p>Scents &amp; Aura</p>
-<a id="folink" href="#" target="_blank" rel="noopener">WhatsApp pe message karein</a>
+<a id="folink" href="#" target="_blank" rel="noopener">Message us on WhatsApp</a>
 <p>&copy; 2026 Scents &amp; Aura</p>
 </div></footer>
 
 <div class="bar">
-<button class="mini" data-act="cart" id="barcart" aria-label="Cart kholein">Cart</button>
+<button class="mini" data-act="cart" id="barcart" aria-label="Open cart">Cart</button>
 <button class="btn wa" data-act="barsend"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.2 14.100c-.2.600-1.200 1.100-1.700 1.200-.4.100-1 .1-1.600-.1-3-1.200-4.900-4.200-5.100-4.400-.1-.2-1.200-1.600-1.200-3s.7-2.100 1-2.400c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.500l.8 2c.1.200.1.300 0 .500l-.4.500c-.1.100-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.100 1 2 1.300 2.300 1.400.3.100.4.100.6-.1l.8-1c.2-.3.4-.2.6-.1l1.900.9c.3.100.5.200.5.300.1.200.1.800-.1 1.400z"/></svg>Order on WhatsApp</button>
 </div>
 <div class="ov" id="ov" data-act="close"></div>
@@ -192,21 +172,21 @@ footer p{margin:6px 0}
 <script>
 /* ===== SETTINGS ===== */
 // WhatsApp number: country code + number, no "+" and no leading 0. Example: 923001234567
-const WA_NUMBER = "923112806462";
+const WA_NUMBER = "923212968501";
 
 /* ===== PRODUCTS =====
    v = bottle look: s shape (r round-corner, c chamfer), w/h body size, r corner size,
    nw/nh neck, cw/ch cap, cap [light,dark], l liquid [top,bottom], f fill level, t glass tint.
    To use a real photo, add img:"images/name.png" to a product. */
 const P=[
-{name:"THE BOSS",img:"boss",price:2499,fam:"Woody",n:["Bergamot, Black pepper","Cedar, Leather","Amber, Musk"],d:"Bold aur confident. Meetings aur dinners mein alag nazar aao.",v:{s:"c",w:74,h:92,r:9,nw:20,nh:7,cw:42,ch:38,cap:["#6b7686","#161b24"],l:["#3b4c70","#0e1428"],f:.72,t:"#c3cddc"}},
-{name:"SAVANNAH",img:"savannah",price:2499,fam:"Fresh",n:["Lemon, Green grass","Sage, Neroli","Vetiver, Tonka"],d:"Khuli hawa jaisi taazgi. Din ke liye bilkul sahi.",v:{s:"r",w:56,h:114,r:6,nw:16,nh:8,cw:26,ch:28,cap:["#f2e0a0","#86692a"],l:["#d4cf62","#6b6a1e"],f:.7,t:"#e0e8c8"}},
-{name:"DEEP OCEAN",img:"deep ocean",price:1999,fam:"Fresh",n:["Sea salt, Mint","Lavender, Marine","Driftwood, Musk"],d:"Thandi, saaf aur fresh. Garmi mein sab se pasand ki jaati hai.",v:{s:"r",w:78,h:86,r:18,nw:20,nh:7,cw:34,ch:30,cap:["#e3ebf2","#6a7a8c"],l:["#36bde0","#0a4a78"],f:.78,t:"#bfe6f4"}},
-{name:"MENTOR",img:"mentor",price:1599,fam:"Woody",n:["Cardamom, Lemon","Sandalwood, Tobacco leaf","Oakmoss, Vanilla"],d:"Calm aur classy. Office ho ya family function, dono mein fit.",v:{s:"c",w:50,h:120,r:7,nw:14,nh:7,cw:24,ch:30,cap:["#e0ab7a","#6a3e1c"],l:["#93603a","#3a2212"],f:.66,t:"#e3d2c0"}},
-{name:"TEHSEEN",img:"tehseen",price:1899,fam:"Sweet",n:["Pink pepper, Mandarin","Rose, Saffron","Amber, Caramel"],d:"Meethi aur warm. Shaadi aur raat ke events ke liye.",v:{s:"r",w:84,h:84,r:42,nw:18,nh:8,cw:30,ch:32,cap:["#f6d3c6","#9a5a4a"],l:["#ecb59c","#a64f69"],f:.7,t:"#f2dcd6"}},
-{name:"FERAL GRACE",img:"feral grace",price:2799,fam:"Sweet",n:["Blackcurrant, Pear","Rose, Jasmine","Praline, Patchouli"],d:"Nazuk magar tez. Aisi khushboo jo log dobara poochte hain.",v:{s:"r",w:68,h:98,r:28,nw:16,nh:8,cw:28,ch:34,cap:["#ecc982","#7a5a1c"],l:["#cc4676","#4d0f2b"],f:.74,t:"#efc9d6"}},
-{name:"CRYSTAL DIVINE",img:"crystal divine",price:2499,fam:"Fresh",n:["Ice mint, Pear","White musk, Iris","Cashmeran, Cedar"],d:"Saaf, thandi aur ujli. Roz ke liye light aur elegant.",v:{s:"c",w:72,h:98,r:16,nw:22,nh:6,cw:38,ch:26,cap:["#ffffff","#8fa3b3"],l:["#f0f9fd","#b4d9ec"],f:.52,t:"#e2f2fa"}},
-{name:"ARABIAN OUD",img:"arabian aud",price:2999,fam:"Oud",n:["Saffron, Rose","Oud, Incense","Amber, Sandalwood"],d:"Gehri aur royal oud. Thodi si kaafi hai, der tak chalti hai.",v:{s:"r",w:82,h:80,r:7,nw:24,nh:7,cw:38,ch:42,cap:["#f2d68e","#6e4f12"],l:["#cf8022","#47200a"],f:.76,t:"#e6cfa2"}}
+{name:"THE BOSS",img:"boss",price:2499,fam:"Woody",n:["Bergamot, Black pepper","Cedar, Leather","Amber, Musk"],d:"Bold and confident. Makes an entrance at meetings and dinners.",v:{s:"c",w:74,h:92,r:9,nw:20,nh:7,cw:42,ch:38,cap:["#6b7686","#161b24"],l:["#3b4c70","#0e1428"],f:.72,t:"#c3cddc"}},
+{name:"SAVANNAH",img:"savannah",price:2499,fam:"Fresh",n:["Lemon, Green grass","Sage, Neroli","Vetiver, Tonka"],d:"Fresh like open air. Made for everyday wear.",v:{s:"r",w:56,h:114,r:6,nw:16,nh:8,cw:26,ch:28,cap:["#f2e0a0","#86692a"],l:["#d4cf62","#6b6a1e"],f:.7,t:"#e0e8c8"}},
+{name:"DEEP OCEAN",img:"deep ocean",price:1999,fam:"Fresh",n:["Sea salt, Mint","Lavender, Marine","Driftwood, Musk"],d:"Cool, clean and fresh. A summer favourite.",v:{s:"r",w:78,h:86,r:18,nw:20,nh:7,cw:34,ch:30,cap:["#e3ebf2","#6a7a8c"],l:["#36bde0","#0a4a78"],f:.78,t:"#bfe6f4"}},
+{name:"MENTOR",img:"mentor",price:1599,fam:"Woody",n:["Cardamom, Lemon","Sandalwood, Tobacco leaf","Oakmoss, Vanilla"],d:"Calm and classy. Works at the office and at family events.",v:{s:"c",w:50,h:120,r:7,nw:14,nh:7,cw:24,ch:30,cap:["#e0ab7a","#6a3e1c"],l:["#93603a","#3a2212"],f:.66,t:"#e3d2c0"}},
+{name:"TEHSEEN",img:"tehseen",price:1899,fam:"Sweet",n:["Pink pepper, Mandarin","Rose, Saffron","Amber, Caramel"],d:"Sweet and warm. Made for weddings and evening events.",v:{s:"r",w:84,h:84,r:42,nw:18,nh:8,cw:30,ch:32,cap:["#f6d3c6","#9a5a4a"],l:["#ecb59c","#a64f69"],f:.7,t:"#f2dcd6"}},
+{name:"FERAL GRACE",img:"feral grace",price:2799,fam:"Sweet",n:["Blackcurrant, Pear","Rose, Jasmine","Praline, Patchouli"],d:"Delicate yet striking. The scent people ask about twice.",v:{s:"r",w:68,h:98,r:28,nw:16,nh:8,cw:28,ch:34,cap:["#ecc982","#7a5a1c"],l:["#cc4676","#4d0f2b"],f:.74,t:"#efc9d6"}},
+{name:"CRYSTAL DIVINE",img:"crystal divine",price:2499,fam:"Fresh",n:["Ice mint, Pear","White musk, Iris","Cashmeran, Cedar"],d:"Clean, cool and bright. Light and elegant for every day.",v:{s:"c",w:72,h:98,r:16,nw:22,nh:6,cw:38,ch:26,cap:["#ffffff","#8fa3b3"],l:["#f0f9fd","#b4d9ec"],f:.52,t:"#e2f2fa"}},
+{name:"ARABIAN OUD",img:"arabian aud",price:2999,fam:"Oud",n:["Saffron, Rose","Oud, Incense","Amber, Sandalwood"],d:"Deep, royal oud. A little goes a long way and it lasts.",v:{s:"r",w:82,h:80,r:7,nw:24,nh:7,cw:38,ch:42,cap:["#f2d68e","#6e4f12"],l:["#cf8022","#47200a"],f:.76,t:"#e6cfa2"}}
 ];
 const DEALS=[
 {n:"Pack of 2",k:2,p:4000},{n:"Pack of 3",k:3,p:6000},{n:"Pack of 4",k:4,p:7500},
@@ -216,7 +196,7 @@ const DEALS=[
 /* ===== HELPERS ===== */
 const $=s=>document.querySelector(s);
 const fmt=n=>"Rs "+n.toLocaleString("en-US");
-const HEAD="Assalam o Alaikum! Scents & Aura se ",FOOT="\nNaam:\nAddress:\nCity:";
+const HEAD="Hello! I would like to order from Scents & Aura:\n",FOOT="\nName:\nAddress:\nCity:";
 let uid=0;
 function pa(s,x,y,w,h,r){const q=(a,b,c,d)=>s==="c"?`L${c} ${d}`:`Q${a} ${b} ${c} ${d}`;
 return`M${x+r} ${y}H${x+w-r}${q(x+w,y,x+w,y+r)}V${y+h-r}${q(x+w,y+h,x+w-r,y+h)}H${x+r}${q(x,y+h,x,y+h-r)}V${y+r}${q(x,y,x+r,y)}Z`}
@@ -256,30 +236,30 @@ const wa=t=>window.open("https://wa.me/"+WA_NUMBER+"?text="+encodeURIComponent(t
 function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove("on"),1500)}
 function sync(){const c=cnt(),b=$("#cc");b.textContent=c;b.style.display=c?"":"none";
 $("#barcart").textContent=c?`${c} item${c>1?"s":""} · ${fmt(tot())}`:"Cart";}
-const st=(m,p,v,id)=>`<div class="st"><button data-act="${m}" data-id="${id}" aria-label="Kam karein">&minus;</button><output>${v}</output><button data-act="${p}" data-id="${id}" aria-label="Zyada karein">+</button></div>`;
+const st=(m,p,v,id)=>`<div class="st"><button data-act="${m}" data-id="${id}" aria-label="Decrease">&minus;</button><output>${v}</output><button data-act="${p}" data-id="${id}" aria-label="Increase">+</button></div>`;
 
 /* ===== PAGE RENDER ===== */
 function grid(){
 $("#grid").innerHTML=P.map((p,i)=>({p,i})).filter(o=>filt==="All"||o.p.fam===filt).map(({p,i})=>
-`<article class="card"><button class="pic" data-act="open" data-id="${i}" aria-label="${p.name} ki detail">${bottle(p)}</button><h3>${p.name}</h3><div class="fam">${p.fam}</div><div class="pr">${fmt(p.price)}</div><button class="btn add" data-act="add" data-id="${i}">Add</button></article>`).join("")}
+`<article class="card"><button class="pic" data-act="open" data-id="${i}" aria-label="${p.name} details">${bottle(p)}</button><h3>${p.name}</h3><div class="pr">${fmt(p.price)}<span class="fam">${p.fam}</span></div><button class="btn add" data-act="add" data-id="${i}">Add</button></article>`).join("")}
 function chips(){$("#chips").innerHTML=["All","Fresh","Woody","Sweet","Oud"].map(f=>`<button class="chip" data-act="f" data-f="${f}" aria-pressed="${f===filt}">${f}</button>`).join("")}
-function deals(){$("#rail").innerHTML=DEALS.map((d,i)=>`<div class="deal${d.best?" best":""}">${d.best?'<span class="tag">Best value</span>':""}<h3>${d.n}</h3><div class="big">${fmt(d.p)}</div><small>${d.best?"4 lo, 1 free. ":""}${fmt(Math.round(d.p/d.k))} per perfume</small><button class="btn" data-act="deal" data-id="${i}">Perfumes chunein</button></div>`).join("")}
+function deals(){$("#rail").innerHTML=DEALS.map((d,i)=>`<div class="deal${d.best?" best":""}">${d.best?'<span class="tag">Best value</span>':""}<h3>${d.n}</h3><div class="big">${fmt(d.p)}</div><small>${d.best?"Buy 4, get 1 free. ":""}${fmt(Math.round(d.p/d.k))} per perfume</small><button class="btn" data-act="deal" data-id="${i}">Choose perfumes</button></div>`).join("")}
 
 /* ===== SHEET ===== */
 function body(){
 if(view==="prod"){const p=P[cur];return`<div class="stage">${bottle(p)}</div><h2>${p.name}</h2><p class="fam2">${p.fam} &middot; <b>${fmt(p.price)}</b></p><p>${p.d}</p>
 <div class="notes"><div><b>Top</b>${p.n[0]}</div><div><b>Heart</b>${p.n[1]}</div><div><b>Base</b>${p.n[2]}</div></div>
 <div class="row"><span>Quantity</span>${st("pm","pp",pq,cur)}</div>
-<div class="stack"><button class="btn wa" data-act="buy">Buy Now on WhatsApp &middot; ${fmt(p.price*pq)}</button><button class="btn line" data-act="addq">Cart mein add karein</button></div>`}
-if(view==="cart"){const e=Object.entries(cart);if(!e.length)return`<h2>Cart</h2><p class="sub">Cart khali hai. Perfume chun kar Add dabayein.</p><div class="stack"><button class="btn ice" style="background:var(--ink);color:var(--ice)" data-act="close">Perfumes dekhein</button></div>`;
-return`<h2>Aap ka cart</h2><div class="list" style="margin-top:12px">${e.map(([i,q])=>`<div class="row" style="flex-wrap:wrap"><div><b>${P[i].name}</b><small>${fmt(P[i].price)} &times; ${q} = ${fmt(P[i].price*q)}</small></div>${st("cm","cp",q,i)}</div>`).join("")}</div>
-<div class="tot"><span>Subtotal</span><span>${fmt(tot())}</span></div><div class="stack"><button class="btn wa" data-act="send">Send order on WhatsApp</button><button class="link" data-act="clear">Cart khali karein</button></div>`}
+<div class="stack"><button class="btn wa" data-act="buy">Buy Now on WhatsApp &middot; ${fmt(p.price*pq)}</button><button class="btn line" data-act="addq">Add to cart</button></div>`}
+if(view==="cart"){const e=Object.entries(cart);if(!e.length)return`<h2>Cart</h2><p class="sub">Your cart is empty. Tap Add on any perfume.</p><div class="stack"><button class="btn ice" style="background:var(--ink);color:var(--ice)" data-act="close">Browse perfumes</button></div>`;
+return`<h2>Your cart</h2><div class="list" style="margin-top:12px">${e.map(([i,q])=>`<div class="row" style="flex-wrap:wrap"><div><b>${P[i].name}</b><small>${fmt(P[i].price)} &times; ${q} = ${fmt(P[i].price*q)}</small></div>${st("cm","cp",q,i)}</div>`).join("")}</div>
+<div class="tot"><span>Subtotal</span><span>${fmt(tot())}</span></div><div class="stack"><button class="btn wa" data-act="send">Send order on WhatsApp</button><button class="link" data-act="clear">Clear cart</button></div>`}
 const d=DEALS[di],n=Object.values(picks).reduce((a,b)=>a+b,0);
-return`<h2>${d.n}</h2><p class="sub">${d.best?"5 perfumes chunein. Ek free hai. ":""}${fmt(d.p)} mein ${d.k} perfumes.</p>
-<div class="ctr">${n} / ${d.k} chune${n===d.k?" &check;":""}<i><s style="width:${n/d.k*100}%"></s></i></div>
+return`<h2>${d.n}</h2><p class="sub">${d.best?"Choose 5 perfumes. One is free. ":""}${fmt(d.p)} for ${d.k} perfumes.</p>
+<div class="ctr">${n} / ${d.k} chosen${n===d.k?" &check;":""}<i><s style="width:${n/d.k*100}%"></s></i></div>
 <div class="list">${P.map((p,i)=>`<div class="row"><div><b>${p.name}</b><small>${p.fam}</small></div>${st("dm","dp",picks[i]||0,i)}</div>`).join("")}</div>
-<div class="stack"><button class="btn wa${n===d.k?"":" dis"}" data-act="dsend" ${n===d.k?"":'aria-disabled="true"'}>${n===d.k?"Send deal on WhatsApp":"Abhi "+(d.k-n)+" aur chunein"}</button></div>`}
-function render(){$("#sh").innerHTML=`<button class="x" data-act="close" aria-label="Band karein">&times;</button>`+body()}
+<div class="stack"><button class="btn wa${n===d.k?"":" dis"}" data-act="dsend" ${n===d.k?"":'aria-disabled="true"'}>${n===d.k?"Send deal on WhatsApp":"Choose "+(d.k-n)+" more"}</button></div>`}
+function render(){$("#sh").innerHTML=`<button class="x" data-act="close" aria-label="Close">&times;</button>`+body()}
 function openS(v){view=v;render();$("#sh").scrollTop=0;$("#ov").classList.add("open");$("#sh").classList.add("open");document.body.style.overflow="hidden";$("#sh .x").focus()}
 function closeS(){$("#ov").classList.remove("open");$("#sh").classList.remove("open");document.body.style.overflow=""}
 function add(i,q){cart[i]=(cart[i]||0)+q;sync();const b=$("#cc");b.classList.remove("pulse");void b.offsetWidth;b.classList.add("pulse");toast(`${P[i].name} added`)}
@@ -290,26 +270,26 @@ const t=e.target.closest("[data-act]");if(!t)return;
 const a=t.dataset.act,id=+t.dataset.id;let keep=true;
 switch(a){
 case"f":filt=t.dataset.f;chips();grid();$("[data-f='"+filt+"']").focus();return;
-case"add":add(id,1);return;
+case"add":add(id,1);t.textContent="Added \u2713";setTimeout(()=>{t.textContent="Add"},900);return;
 case"open":cur=id;pq=1;openS("prod");return;
 case"cart":openS("cart");return;
 case"close":closeS();return;
 case"pm":pq=Math.max(1,pq-1);break;
 case"pp":pq=Math.min(20,pq+1);break;
 case"addq":add(cur,pq);closeS();return;
-case"buy":{const p=P[cur];wa(HEAD+"order karna hai:\n"+`${pq}x ${p.name} - ${fmt(p.price*pq)}`+"\nTotal: "+fmt(p.price*pq)+FOOT);return}
+case"buy":{const p=P[cur];wa(HEAD+`${pq}x ${p.name} - ${fmt(p.price*pq)}`+"\nTotal: "+fmt(p.price*pq)+FOOT);return}
 case"cm":if(--cart[id]<=0)delete cart[id];sync();break;
 case"cp":cart[id]++;sync();break;
 case"clear":cart={};sync();break;
 case"send":case"barsend":
-if(!cnt()){wa("Assalam o Alaikum! Scents & Aura ke bare mein poochna hai.");return}
-wa(HEAD+"order karna hai:\n"+ln(cart).join("\n")+"\nTotal: "+fmt(tot())+FOOT);return;
+if(!cnt()){wa("Hello! I have a question about Scents & Aura.");return}
+wa(HEAD+ln(cart).join("\n")+"\nTotal: "+fmt(tot())+FOOT);return;
 case"deal":di=id;picks={};openS("deal");return;
 case"dp":if(Object.values(picks).reduce((x,y)=>x+y,0)<DEALS[di].k)picks[id]=(picks[id]||0)+1;break;
 case"dm":if(picks[id]>0)picks[id]--;break;
 case"dsend":{const d=DEALS[di];if(Object.values(picks).reduce((x,y)=>x+y,0)!==d.k)return;
 const l=Object.entries(picks).filter(x=>x[1]>0).map(([i,q])=>`${q}x ${P[i].name}`).join("\n");
-wa(HEAD+"deal order karni hai:\nDeal: "+d.n+"\n"+l+"\nDeal price: "+fmt(d.p)+(d.best?" (5 perfumes, 1 free)":"")+FOOT);return}
+wa("Hello! I would like to order a deal from Scents & Aura:\nDeal: "+d.n+"\n"+l+"\nDeal price: "+fmt(d.p)+(d.best?" (5 perfumes, 1 free)":"")+FOOT);return}
 }
 if(a==="cm"&&!cnt()){render();$("#sh .x").focus();return}
 render();const f=document.querySelector(`#sh [data-act="${a}"][data-id="${id}"]`)||document.querySelector(`#sh [data-act="${a}"]`);if(f)f.focus();
@@ -317,7 +297,6 @@ render();const f=document.querySelector(`#sh [data-act="${a}"][data-id="${id}"]`
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeS()});
 
 /* ===== INIT ===== */
-$("#heroart").innerHTML=bottle(P[2],1);
 $("#folink").href="https://wa.me/"+WA_NUMBER;
 chips();grid();deals();sync();
 </script>
